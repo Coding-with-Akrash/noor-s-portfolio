@@ -364,22 +364,30 @@
                     </div>
                 </div>
                 <div class="col-lg-7">
-                    <form class="contact-form" id="contactForm">
-                        <div class="row">
-                            <div class="col-md-6 mb-3">
-                                <input type="text" class="form-control" placeholder="Your Name" required>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <input type="email" class="form-control" placeholder="Your Email" required>
-                            </div>
+                    <form id="contactForm" action="https://formsubmit.co/hifzunnisa2005@gmail.com" method="POST">
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <div class="form-group floating-label">
+                            <input class="form-control" type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Your Name</label>
                         </div>
-                        <div class="mb-3">
-                            <input type="text" class="form-control" placeholder="Subject" required>
+                        <div class="form-group floating-label">
+                            <input class="form-control" type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Your Email</label>
                         </div>
-                        <div class="mb-3">
-                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        <div class="form-group floating-label">
+                            <input class="form-control" type="text" id="subject" name="subject" placeholder=" ">
+                            <label for="subject">Subject</label>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                        <div class="form-group floating-label">
+                            <textarea class="form-control" id="message" name="message" placeholder=" " required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <span class="btn-text">Send Message</span>
+                            <div class="spinner"></div>
+                        </button>
+                        <div class="form-message"></div>
                     </form>
                 </div>
             </div>
@@ -388,7 +396,7 @@
 
     <footer class="footer bg-dark text-white py-4">
         <div class="container text-center">
-            <p class="mb-0">&copy; 2024 Hifzun-Nisa. All rights reserved.</p>
+            <p class="mb-0">&copy; 2026 Hifzun-Nisa. All rights reserved.</p>
         </div>
     </footer>
 
